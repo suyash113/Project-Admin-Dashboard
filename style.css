@@ -1,0 +1,244 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.container {
+    height: 100vh;
+    text-align: center;
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr;
+}
+
+.sidebar {
+    background-color: #3593d1;
+    color: white;
+    font-size: large;
+    grid-column: 1/2;
+    grid-row: 1/-1;
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.sidebar .logos-names ul{
+    padding: 20px;
+    margin: 20px;
+    display: grid;
+    grid-template-rows: 2fr repeat(9, 1fr);
+}
+
+.sidebar .logos-names ul li {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    align-items: center;
+    gap: 15px; 
+    margin-bottom: 20px;
+}
+
+.logos-names ul li {
+    margin: 10px;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+}
+
+.header {
+    background-color: white;
+    box-shadow: 5px 0px 10px #888888;
+    height: 220px;
+    grid-column: 2/-1;
+    grid-row: 1/2;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+    /* padding-left: 50px;
+    padding-right: 50px; */
+    padding: 0 5%;
+}
+
+.search-input {
+    background-color: #e2e8f0; border: none; border-radius: 20px;
+    width: 50%; /* Adjust width as needed */
+    height: 30px;
+    background-color: #e2e8f0; 
+    border: none; 
+    border-radius: 20px;
+    padding-left: 15px;
+    display: block;
+    margin-right: auto;
+}
+
+.main-content {
+    grid-column: 2/-1;
+    grid-row: 2/-1;
+    background-color: #e2e8f0;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    align-items: start; 
+}
+
+.greet {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-right: auto;         
+    margin-bottom: auto;
+}
+
+.icon{
+    width: 30px;
+    height: 30px;
+    padding-right: 10px;
+    
+}
+
+.profile {
+    width: 50px;
+    height: 50px;
+}
+
+.search-profile ul {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    list-style: none;
+}
+
+.search-profile ul li {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+} 
+
+.search-profile ul li:nth-child(2) {
+    flex: 1;
+}
+
+.search-bar {
+    width:300px;
+    height:50px;
+    margin-right: auto;
+}
+
+.profile-buttons ul{
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    list-style: none;
+}
+
+.button {
+    /* background-color:#3593d1;
+    border-radius: 15px;
+    width: 100px;
+    height: 30px; */
+    background-color: #3593d1;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    width: 90px;
+    height: 35px;
+    margin-left: 15px;
+}
+
+.announcement {
+    background-color: white;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    margin-bottom:50px;
+    text-align: left;
+}
+
+.people {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    background-color: white;
+    padding: 10px;
+}
+
+.people .logos ul li {
+    display: flex;
+    padding: 10px;
+}
+
+.info {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.articlecards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px, 1fr));
+    gap: 20px;
+    align-self: auto;
+}
+
+.announcements-trending {
+    margin: 20px;
+    text-align: left;
+}
+
+.article {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.cards {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    height: 200px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    border-left: 8px solid #f0b429;
+    display: flex;
+    flex-direction: column;
+    justify-content:start;
+    text-align: left;
+}
+
+.item {
+    align-content: center;
+    border-bottom: 1px solid black ;
+    padding: 10px;
+}
+
+.item-last {
+    padding: 10px;
+}
+
+.title {
+    margin-bottom: 10px;
+}
+
+.profile-buttons ul li:nth-child(2) {
+    margin-right: auto; 
+    padding-left: 20px;
+}
+
+.profile-buttons ul {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    list-style: none;
+}
+
+.card-icons {
+    margin-top: auto; /* Pushes icons to the bottom */
+    align-self: flex-end; /* Pushes icons to the right */
+    display: flex;
+    gap: 15px;
+}
+
+.icon-small {
+    width: 24px;
+    height: 24px;
+}
